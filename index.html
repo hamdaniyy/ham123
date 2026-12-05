@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My Little World — website profil pribadi, cerita, galeri, dan musik.">
+  <meta name="theme-color" content="#fff5f8">
+  <title>My Little World — Personal Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="My Little World, beranda"><span class="brand-mark">✦</span> My Little World</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav-menu" id="nav-menu" aria-label="Navigasi utama">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About Me</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
+        <a class="nav-link" href="#music">Music</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-visual">
+          <div class="photo-orbit orbit-a"></div><div class="photo-orbit orbit-b"></div>
+          <img id="hero-photo" class="hero-photo" src="./assets/images/profile-main.svg" alt="Foto profil utama">
+          <span class="floating-star star-a">✧</span><span class="floating-star star-b">✦</span>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow" id="hero-greeting">WELCOME TO MY LITTLE WORLD</p>
+          <h1>Halo, saya <span id="hero-name">Hamdani</span><span class="title-dot">.</span></h1>
+          <p class="hero-subtitle" id="hero-tagline">Dreamer · Creative Soul · Collector of Gentle Moments</p>
+          <p class="hero-description" id="hero-bio">Sebuah ruang kecil untuk menyimpan cerita, hal-hal yang saya cintai, impian masa depan, dan melodi favorit yang menemani hari.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#about">Kenali Saya <span>↗</span></a>
+            <a class="button button-secondary" href="#music">Dengarkan Musik <span>♫</span></a>
+          </div>
+          <p class="scroll-note">Gulir perlahan untuk menjelajah <span>↓</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">GET TO KNOW ME</p>
+          <h2>Tentang <em>Saya</em></h2>
+          <p>Sedikit cerita dan informasi tentang diri saya.</p>
+        </div>
+        <div class="about-grid">
+          <article class="about-card">
+            <img id="about-photo" src="./assets/images/profile-about.svg" alt="Foto tentang saya">
+            <div class="quote"><span>“</span><p id="about-quote">Mengumpulkan momen sederhana, kenangan hangat, dan mimpi-mimpi kecil.</p></div>
+          </article>
+          <div class="info-grid" id="info-grid">
+            <article class="info-card"><span class="info-icon">♡</span><span class="info-label">Nama Lengkap</span><strong id="about-fullname">Hamdani</strong></article>
+            <article class="info-card"><span class="info-icon">⌁</span><span class="info-label">Tempat & Tanggal Lahir</span><strong id="about-birth">Isi tempat dan tanggal lahir</strong></article>
+            <article class="info-card"><span class="info-icon">✧</span><span class="info-label">Hobi</span><strong id="about-hobby">Desain, musik, dan belajar hal baru</strong></article>
+            <article class="info-card"><span class="info-icon">☆</span><span class="info-label">Cita-cita</span><strong id="about-dream">Terus berkembang dan berkarya</strong></article>
+            <article class="info-card"><span class="info-icon">⌘</span><span class="info-label">NIM</span><strong id="about-nim">Isi NIM</strong></article>
+            <article class="info-card"><span class="info-icon">✎</span><span class="info-label">Keahlian</span><strong id="about-skill">Desain grafis dan editing</strong></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">CAPTURED MOMENTS</p>
+          <h2>My <em>Gallery</em></h2>
+          <p>Potongan momen dan cerita yang ingin saya simpan.</p>
+        </div>
+        <div class="gallery-grid" id="gallery-grid" aria-live="polite"></div>
+        <p class="gallery-hint">Pilih foto untuk melihatnya lebih dekat.</p>
+      </div>
+    </section>
+
+    <section class="section music-section" id="music">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">SOFT MELODIES</p>
+          <h2>My Favorite <em>Music</em></h2>
+          <p>Putar lagu pilihan sambil menjelajahi halaman ini.</p>
+        </div>
+        <div class="music-card">
+          <div class="record-art"><div class="record"><div class="record-center">♫</div></div><span class="music-spark">✧</span></div>
+          <div class="music-content">
+            <div class="track-kicker">NOW PLAYING</div>
+            <h3 id="track-title">What If I Call</h3>
+            <p class="track-artist" id="track-artist">My playlist</p>
+            <audio id="audio-player" controls preload="metadata">
+              <source src="./assets/audio/what-if-i-call.mp3" type="audio/mpeg">
+              Browser kamu tidak mendukung pemutar audio.
+            </audio>
+            <p class="audio-note" id="audio-note">Jika lagu tidak bisa diputar, pastikan file MP3 tersedia di folder assets/audio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>Made with <span>♥</span> · <strong id="footer-name">My Little World</strong></p><a href="#top">Kembali ke atas ↑</a></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Tutup">×</button>
+    <button class="lightbox-arrow lightbox-prev" id="lightbox-prev" type="button" aria-label="Foto sebelumnya">‹</button>
+    <figure><img id="lightbox-image" src="" alt=""><figcaption id="lightbox-caption"></figcaption></figure>
+    <button class="lightbox-arrow lightbox-next" id="lightbox-next" type="button" aria-label="Foto berikutnya">›</button>
+  </div>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
